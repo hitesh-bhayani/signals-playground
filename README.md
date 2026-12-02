@@ -2,6 +2,8 @@
 
 **Live demo: https://hitesh-bhayani.github.io/signals-playground/**
 
+![signals-playground screenshot](docs/screenshot.png)
+
 Signals are turning into the shared reactivity model of the web. Vue, Preact, Solid and Angular all use them, and there is a [TC39 proposal](https://github.com/tc39/proposal-signals) to put them in the language. This playground runs the **same reactive graph and the same benchmarks** on five implementations, so the differences are visible instead of theoretical.
 
 | Library | Version | Evaluation | Effects | `batch()` |
